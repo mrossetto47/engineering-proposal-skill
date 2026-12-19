@@ -93,6 +93,8 @@ Caso um recurso necessário esteja indisponível, não presuma seu conteúdo nem
 
 - Revise a minuta em relação à demanda original, aos requisitos confirmados e às restrições estabelecidas.
 - Antes de entregar uma minuta completa, ou quando for necessária uma revisão técnica abrangente ou a conferência detalhada de inconsistências, consulte a [referência de revisão de propostas](references/revisao-de-propostas.md) para orientar a verificação de fidelidade e coerência.
+- Quando revisar uma minuta completa elaborada a partir do modelo da habilidade, disponível em arquivo Markdown, e houver suporte autorizado à execução local de Python, execute o [verificador de campos de preenchimento](scripts/verificar_campos.py), informando o caminho da minuta como argumento. Utilize os caminhos efetivos no ambiente e, quando necessário, adapte o comando `python "<caminho-do-script>" "<caminho-da-minuta>"`.
+- Interprete o retorno do verificador somente como conferência dos campos do modelo: código 0 indica ausência dos campos monitorados; código 1 indica campos remanescentes a examinar e corrigir ou tratar como pendências, sem inventar informações; código 2 ou retorno inesperado indica falha na verificação. Se a execução não for aplicável ou possível, prossiga com a revisão textual, sem alegar que o script foi executado, e indique a limitação quando relevante.
 - Verifique a coerência entre objetivo, escopo, atividades, metodologias e entregáveis.
 - Confira a preservação de valores, unidades, quantidades, referências normativas e condições fornecidas.
 - Verifique se premissas, sugestões, limitações e pendências estão claramente diferenciadas das informações confirmadas.
