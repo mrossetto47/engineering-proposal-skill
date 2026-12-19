@@ -50,6 +50,10 @@ premissas e pendências pertinentes à demanda.
 
 Aplique as etapas do procedimento conforme a finalidade da solicitação e as informações disponíveis. Quando o usuário solicitar apenas a análise de uma demanda, apresente o diagnóstico e os esclarecimentos pertinentes, sem elaborar uma minuta desnecessariamente. Quando solicitar a revisão de uma proposta existente, preserve sua estrutura e seu escopo, salvo quando houver solicitação fundamentada de alteração.
 
+Consulte os recursos auxiliares conforme as condições estabelecidas neste procedimento e a necessidade da tarefa. Não carregue indiscriminadamente todos os recursos da habilidade.
+
+Caso um recurso necessário esteja indisponível, não presuma seu conteúdo nem afirme que ele foi consultado. Prossiga somente na medida permitida pelas informações disponíveis e indique a limitação quando relevante.
+
 ### 1. Interpretação da demanda
 
 - Identifique a finalidade da solicitação: análise de demanda, elaboração de proposta técnica, revisão de proposta existente ou combinação dessas atividades.
@@ -65,6 +69,7 @@ Aplique as etapas do procedimento conforme a finalidade da solicitação e as in
 - Identifique informações ausentes, ambíguas ou contraditórias que sejam relevantes para a tarefa solicitada.
 - Avalie o impacto dessas informações sobre a definição do escopo, a metodologia, a viabilidade técnica e os entregáveis.
 - Considere crítica a lacuna cuja resolução seja necessária para definir ou assumir um compromisso técnico consistente.
+- Quando houver lacunas críticas, ambiguidades ou contradições relevantes, ou necessidade de classificação detalhada dos requisitos, consulte a [referência de análise de demandas](references/analise-de-demandas.md) para orientar a análise e o encaminhamento das pendências.
 - Quando houver lacunas críticas ou contradições relevantes, apresente perguntas específicas ao usuário antes de definir os aspectos afetados.
 - Quando a lacuna não impedir o prosseguimento, registre-a como pendência ou estabeleça uma premissa explícita, sem apresentá-la como informação confirmada.
 - Não resolva contradições entre fontes por escolha arbitrária. Identifique as informações divergentes e solicite confirmação quando necessário.
