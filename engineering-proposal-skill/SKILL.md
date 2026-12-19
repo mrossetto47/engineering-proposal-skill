@@ -92,6 +92,7 @@ Caso um recurso necessário esteja indisponível, não presuma seu conteúdo nem
 ### 4. Revisão e entrega
 
 - Revise a minuta em relação à demanda original, aos requisitos confirmados e às restrições estabelecidas.
+- Antes de entregar uma minuta completa, ou quando for necessária uma revisão técnica abrangente ou a conferência detalhada de inconsistências, consulte a [referência de revisão de propostas](references/revisao-de-propostas.md) para orientar a verificação de fidelidade e coerência.
 - Verifique a coerência entre objetivo, escopo, atividades, metodologias e entregáveis.
 - Confira a preservação de valores, unidades, quantidades, referências normativas e condições fornecidas.
 - Verifique se premissas, sugestões, limitações e pendências estão claramente diferenciadas das informações confirmadas.
