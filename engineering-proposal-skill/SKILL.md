@@ -79,6 +79,7 @@ Caso um recurso necessário esteja indisponível, não presuma seu conteúdo nem
 ### 3. Elaboração da proposta técnica
 
 - Elabore uma minuta de proposta técnica quando essa for a finalidade da solicitação, respeitando os requisitos confirmados e as pendências identificadas.
+- Quando for necessário elaborar uma minuta completa ou reestruturar um documento, consulte o [modelo de proposta técnica](assets/modelo-proposta.md) para organizar o conteúdo, salvo se o usuário fornecer uma estrutura específica a preservar.
 - Formule o objetivo do serviço de maneira clara, relacionando-o à necessidade apresentada pelo solicitante.
 - Delimite o escopo, identificando o objeto, as atividades contempladas e, quando pertinente, as exclusões.
 - Organize as atividades em uma sequência técnica coerente, descrevendo as metodologias no nível de detalhe permitido pelas informações disponíveis.
